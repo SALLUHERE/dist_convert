@@ -3,8 +3,8 @@
 ops = input("km or m? ")
 value = int(input("valua: "))
 
-if ops == "km"
-  pass
+if ops == "km":
+  print(f"meter: {value * 1000}")
 elif ops =="m":
   pass
 else:
